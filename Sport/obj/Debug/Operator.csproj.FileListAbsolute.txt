@@ -1,0 +1,14 @@
+C:\Users\anton\OneDrive\Desktop\console\Operator\bin\Debug\Operator.exe.config
+C:\Users\anton\OneDrive\Desktop\console\Operator\bin\Debug\Operator.exe
+C:\Users\anton\OneDrive\Desktop\console\Operator\bin\Debug\Operator.pdb
+C:\Users\anton\OneDrive\Desktop\console\Operator\obj\Debug\Operator.csproj.AssemblyReference.cache
+C:\Users\anton\OneDrive\Desktop\console\Operator\obj\Debug\Operator.csproj.CoreCompileInputs.cache
+C:\Users\anton\OneDrive\Desktop\console\Operator\obj\Debug\Operator.exe
+C:\Users\anton\OneDrive\Desktop\console\Operator\obj\Debug\Operator.pdb
+C:\Users\st310-03\Desktop\Hello-c\Operator\obj\Debug\Operator.csproj.AssemblyReference.cache
+C:\Users\st310-03\Desktop\Hello-c\Operator\obj\Debug\Operator.csproj.CoreCompileInputs.cache
+C:\Users\st310-03\Desktop\Hello-c\Operator\obj\Debug\Operator.exe
+C:\Users\st310-03\Desktop\Hello-c\Operator\obj\Debug\Operator.pdb
+C:\Users\st310-03\Desktop\Hello-c\Operator\bin\Debug\Operator.exe.config
+C:\Users\st310-03\Desktop\Hello-c\Operator\bin\Debug\Operator.exe
+C:\Users\st310-03\Desktop\Hello-c\Operator\bin\Debug\Operator.pdb

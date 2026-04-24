@@ -1,0 +1,7 @@
+C:\Users\st310-03\Desktop\Hvorenkov.A.O_01_08\Sport\bin\Debug\Operator.exe.config
+C:\Users\st310-03\Desktop\Hvorenkov.A.O_01_08\Sport\bin\Debug\Operator.exe
+C:\Users\st310-03\Desktop\Hvorenkov.A.O_01_08\Sport\bin\Debug\Operator.pdb
+C:\Users\st310-03\Desktop\Hvorenkov.A.O_01_08\Sport\obj\Debug\SportSmens.csproj.AssemblyReference.cache
+C:\Users\st310-03\Desktop\Hvorenkov.A.O_01_08\Sport\obj\Debug\SportSmens.csproj.CoreCompileInputs.cache
+C:\Users\st310-03\Desktop\Hvorenkov.A.O_01_08\Sport\obj\Debug\Operator.exe
+C:\Users\st310-03\Desktop\Hvorenkov.A.O_01_08\Sport\obj\Debug\Operator.pdb
